@@ -1,4 +1,4 @@
-# Tariani Voice
+# Seven Labs
 
 A Gemini-powered story and study app with online voice narration. Supabase manages email/password and Google sign-in; visitors never receive the Gemini API key.
 

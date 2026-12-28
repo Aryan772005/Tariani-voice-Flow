@@ -275,7 +275,7 @@ function SpeechStudio({ session }) {
     const url = URL.createObjectURL(file)
     const link = document.createElement('a')
     link.href = url
-    link.download = 'tariani-story.txt'
+    link.download = 'seven-labs-story.txt'
     link.click()
     window.setTimeout(() => URL.revokeObjectURL(url), 1000)
   }
@@ -352,7 +352,7 @@ function SpeechStudio({ session }) {
     const url = URL.createObjectURL(file)
     const link = document.createElement('a')
     link.href = url
-    link.download = 'tariani-study-guide.txt'
+    link.download = 'seven-labs-study-guide.txt'
     link.click()
     window.setTimeout(() => URL.revokeObjectURL(url), 1000)
   }
@@ -634,7 +634,7 @@ function SpeechStudio({ session }) {
     <section className="speech-studio" id="studio">
       <div className="studio-heading">
         <div>
-          <div className="eyebrow">Tariani Voice Studio</div>
+          <div className="eyebrow">Seven Labs Studio</div>
           <h2>Learn it.<br />Hear it <em>your way.</em></h2>
         </div>
         <p>Create original stories with Gemini, or switch to Study mode to turn a public YouTube link into notes and questions.</p>
@@ -806,7 +806,7 @@ function SpeechStudio({ session }) {
           <div className="generated-audio">
             <span>{audioLabel}</span>
             <audio controls src={audioUrl}>Your browser does not support audio playback.</audio>
-            <a className="download-link" href={audioUrl} download={`tariani-${audioLabel === 'Study summary' ? 'study-summary' : 'story'}.wav`}>Download narration WAV ↓</a>
+            <a className="download-link" href={audioUrl} download={`seven-labs-${audioLabel === 'Study summary' ? 'study-summary' : 'story'}.wav`}>Download narration WAV ↓</a>
           </div>
         )}
       </div>
@@ -874,9 +874,9 @@ function App() {
     <div className="site">
       <header className="nav-shell">
         <nav className="nav" aria-label="Main navigation">
-          <a className="brand" href="#" aria-label="Tariani Voice home">
+          <a className="brand" href="#" aria-label="Seven Labs home">
             <span className="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            <span>Tariani Voice</span>
+            <span>Seven Labs</span>
           </a>
           <button className="menu-button" type="button" aria-label="Toggle menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
             <span></span><span></span>
@@ -944,7 +944,7 @@ function App() {
       </main>
 
       <footer>
-        <a className="brand footer-brand" href="#"><span className="brand-mark"><i></i><i></i><i></i><i></i></span><span>Tariani Voice</span></a>
+        <a className="brand footer-brand" href="#"><span className="brand-mark"><i></i><i></i><i></i><i></i></span><span>Seven Labs</span></a>
         <p>Study a source. Hear what matters.</p>
       </footer>
     </div>

@@ -114,9 +114,9 @@ function AuthPage({ passwordRecovery = false, initialError = '', onPasswordUpdat
     <main className="auth-page">
       <div className="auth-glow auth-glow-one" aria-hidden="true"></div>
       <div className="auth-glow auth-glow-two" aria-hidden="true"></div>
-      <a className="auth-brand" href="/" aria-label="Tariani Voice home">
+      <a className="auth-brand" href="/" aria-label="Seven Labs home">
         <span className="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        <span>Tariani Voice</span>
+        <span>Seven Labs</span>
       </a>
 
       <div className="auth-layout">
@@ -138,7 +138,7 @@ function AuthPage({ passwordRecovery = false, initialError = '', onPasswordUpdat
 
         <section className="auth-card" aria-labelledby="auth-heading">
           <div className="auth-card-heading">
-            <span className="auth-card-kicker">TARIANI VOICE</span>
+            <span className="auth-card-kicker">SEVEN LABS</span>
             <h2 id="auth-heading">{heading}</h2>
             <p>
               {isUpdate
@@ -236,7 +236,7 @@ function AuthPage({ passwordRecovery = false, initialError = '', onPasswordUpdat
           <p className="auth-privacy">Your Gemini key stays on the server. Your password is managed by Supabase.</p>
         </section>
       </div>
-      <footer className="auth-footer"><span>© Tariani Voice</span><span>Stories, voices, and study in one place.</span></footer>
+      <footer className="auth-footer"><span>© Seven Labs</span><span>Stories, voices, and study in one place.</span></footer>
     </main>
   )
 }

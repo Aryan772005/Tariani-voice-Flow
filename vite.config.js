@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 import { createGeminiMiddleware } from './server/gemini-api.js'
 
 const geminiApiPlugin = {
-  name: 'tariani-gemini-api',
+  name: 'seven-labs-gemini-api',
   configureServer(server) {
     server.middlewares.use(createGeminiMiddleware())
   },

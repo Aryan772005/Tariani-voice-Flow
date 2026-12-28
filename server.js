@@ -104,5 +104,5 @@ const server = createServer(async (request, response) => {
 server.requestTimeout = 95000
 server.headersTimeout = 96000
 server.listen(port, host, () => {
-  console.log(`Tariani Voice is listening on http://${host}:${port}`)
+  console.log(`Seven Labs is listening on http://${host}:${port}`)
 })
